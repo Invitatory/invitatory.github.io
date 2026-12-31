@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invitatory</title>
+<meta name="description" content="Rosaries and prayer beads from the Anglican, Catholic and Eastern Orthodox traditions, with the words for each bead, and the Anglican Daily Office.">
+<meta name="theme-color" content="#8d1226" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#4d0b17" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="main-page">
+<a id="home" href="#" aria-label="Main page" title="Main page">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+</a>
+<button id="menu-button" type="button" popovertarget="site-menu" aria-label="Menu" title="Menu">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+</button>
+<div id="site-menu" popover>
+  <button id="menu-close" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Close menu" title="Close menu">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  </button>
+  <div class="menu">
+    <a href="https://github.com/Invitatory/Invitatory">GitHub</a>
+    <a href="#resources">Our other resources</a>
+    <a href="#contact">Contact</a>
+    <a href="#license">License</a>
+  </div>
+  <h2 id="language-label">Language</h2>
+  <div class="menu" id="languages" role="group" aria-labelledby="language-label"></div>
+</div>
+<div id="rosary" aria-hidden="true" hidden></div>
+<main>
+  <section id="main" tabindex="-1">
+    <header>
+      <div id="window" aria-hidden="true"></div>
+      <h1>Invitatory</h1>
+      <p>Rosaries, prayer beads and the Daily Office, with the words in front of you.</p>
+    </header>
+    <div class="content">
+      <div class="menu">
+        <a href="#rosaries">Rosaries and prayer beads</a>
+        <a href="#office">Anglican Daily Office</a>
+      </div>
+      <article id="traditions">
+        <h2>Three traditions, one habit of prayer</h2>
+        <dl>
+          <dt>Anglican Daily Office</dt>
+          <dd>Morning, Evening and Night Prayer from the Book of Common Prayer. The psalms, Bible readings and prayers follow the date.</dd>
+          <dt>Anglican prayer beads</dt>
+          <dd>Four weeks of seven beads, with prayers from the saints, from writers such as Julian of Norwich and George Herbert, and for every day.</dd>
+          <dt>Catholic rosaries and chaplets</dt>
+          <dd>The rosary as it is prayed today and in three older forms, and chaplets such as the Seven Sorrows and Saint Michael.</dd>
+          <dt>Eastern Orthodox prayer rope</dt>
+          <dd>The Jesus Prayer on a rope of 100, 50 or 33 knots, and the Rule of Saint Pachomius.</dd>
+        </dl>
+      </article>
+      <blockquote>
+        <p>O come, let us sing unto the Lord; let us heartily rejoice in the strength of our salvation.</p>
+        <footer>Psalm 95, the invitatory: the call to prayer that opens Morning Prayer.</footer>
+      </blockquote>
+    </div>
+    <footer>
+      <div>
+        <a href="#license">License</a>
+        <a href="#contact">Contact</a>
+        <a href="#resources">Our other resources</a>
+        <a href="https://github.com/Invitatory/Invitatory">GitHub</a>
+      </div>
+      <p>Copyright © 2026 Neomediavalist</p>
+      <p>Free to use, share and change under the GNU General Public License, version 3.</p>
+    </footer>
+  </section>
+  <section id="rosaries" tabindex="-1" hidden>
+    <h1>Rosaries and prayer beads</h1>
+    <div class="menu">
+      <a href="#anglican">Anglican</a>
+      <a href="#catholic">Catholic</a>
+      <a href="#orthodox">Eastern Orthodox</a>
+    </div>
+  </section>
+  <section id="office" tabindex="-1" hidden>
+    <h1>Anglican Daily Office</h1>
+    <p>From the Book of Common Prayer (1979), with the psalms and Bible readings for today. If you pray with others, they say the words in bold.</p>
+    <div class="menu">
+      <a href="#office/morning/0/0">Morning Prayer</a>
+      <a href="#office/evening/0/0">Evening Prayer</a>
+      <a href="#office/night/0/0">Night Prayer <small>Compline</small></a>
+    </div>
+  </section>
+  <section id="anglican" tabindex="-1" hidden>
+    <a class="up" href="#rosaries">← Rosaries and prayer beads</a>
+    <h1>Anglican</h1>
+    <h2>Everyday prayer</h2>
+    <div class="menu" id="anglican-everyday"></div>
+    <h2>Writers and mystics</h2>
+    <div class="menu" id="anglican-writers"></div>
+    <h2>Saints</h2>
+    <div class="menu" id="anglican-saints"></div>
+  </section>
+  <section id="catholic" tabindex="-1" hidden>
+    <a class="up" href="#rosaries">← Rosaries and prayer beads</a>
+    <h1>Catholic</h1>
+    <h2>Rosaries</h2>
+    <div class="menu" id="catholic-rosary"></div>
+    <h2>Chaplets</h2>
+    <div class="menu" id="catholic-chaplet"></div>
+  </section>
+  <section id="orthodox" tabindex="-1" hidden>
+    <a class="up" href="#rosaries">← Rosaries and prayer beads</a>
+    <h1>Eastern Orthodox</h1>
+    <h2>Prayer rope</h2>
+    <div class="menu" id="orthodox-rope"></div>
+  </section>
+  <section id="setup" tabindex="-1" hidden>
+    <a class="up" id="up"></a>
+    <h1 id="rosary-name"></h1>
+    <p id="rosary-about"></p>
+    <label for="set" id="set-label"></label>
+    <select id="set" autocomplete="off"></select>
+    <button id="begin" type="button">Begin</button>
+  </section>
+  <section id="resources" tabindex="-1" hidden>
+    <h1>Our other resources</h1>
+    <p>Anglican Universalist</p>
+    <div class="menu">
+      <a href="https://t.me/angunv">Telegram channel, in Russian</a>
+      <a href="https://angunv.substack.com">Substack, in English</a>
+    </div>
+  </section>
+  <section id="contact" tabindex="-1" hidden>
+    <h1>Contact</h1>
+    <p>Write to us if you:</p>
+    <ul>
+      <li>would like a new prayer, rosary or language added</li>
+      <li>have noticed a typo or a mistake in a translation</li>
+      <li>believe that a text here is under copyright and should not be used</li>
+      <li>have any other suggestion</li>
+    </ul>
+    <p>Please say which prayer or page you mean. If it is about copyright, tell us which text it is and who holds the rights.</p>
+    <p id="email"><a href="mailto:neomediavalist@pm.me">neomediavalist@pm.me</a></p>
+  </section>
+  <section id="license" tabindex="-1" hidden>
+    <h1>License</h1>
+    <p>Copyright © 2026 Neomediavalist</p>
+    <p>Invitatory is free software. You may use, share and change it under the terms of the GNU General Public License, version 3. It comes with no warranty.</p>
+    <p>The license does not cover the prayers, psalms and Bible verses. They are not ours to license.</p>
+    <p>The readings are from the World English Bible Updated, which is in the public domain.</p>
+    <p id="translations" hidden>Where we found no published translation, the translation is ours. You may use it under the same license.</p>
+    <p><a href="LICENSE.txt">Read the full license</a></p>
+  </section>
+  <section id="step" aria-live="polite" hidden></section>
+  <nav aria-label="Prayers" hidden>
+    <button id="back" type="button">← Back</button>
+    <button id="next" type="button">Next →</button>
+  </nav>
+</main>
+<script src="rosaries.js"></script>
+<script src="psalter.js"></script>
+<script src="lectionary.js"></script>
+<script src="collects.js"></script>
+<script src="offices.js"></script>
+<script src="translate.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

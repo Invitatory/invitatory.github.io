@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- The rose window of the main page, as drawn by drawWindow() in app.js. -->
+  <rect width="512" height="512" rx="112" fill="#8d1226"/>
+  <g transform="translate(256 256) scale(1.08)" fill="none" stroke="#e9a9b2" stroke-width="1.5">
+    <circle r="197"/><circle r="188"/>
+    <g transform="rotate(0)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(30)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(60)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(90)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(120)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(150)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(180)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(210)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(240)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(270)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(300)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <g transform="rotate(330)"><path fill="#d9566c" d="M0-68C26-98 26-128 0-146C-26-128-26-98 0-68Z"/><circle fill="#f3c6b8" cy="-166" r="15"/><path fill="#b02a43" transform="rotate(15)" d="M0-112C13-130 20-150 14-180H-14C-20-150-13-130 0-112Z"/></g>
+    <circle r="62"/>
+    <g transform="rotate(0)"><path fill="#f3c6b8" d="M0-20C13-32 13-46 0-56C-13-46-13-32 0-20Z"/></g>
+    <g transform="rotate(45)"><path fill="#f3c6b8" d="M0-20C13-32 13-46 0-56C-13-46-13-32 0-20Z"/></g>
+    <g transform="rotate(90)"><path fill="#f3c6b8" d="M0-20C13-32 13-46 0-56C-13-46-13-32 0-20Z"/></g>
+    <g transform="rotate(135)"><path fill="#f3c6b8" d="M0-20C13-32 13-46 0-56C-13-46-13-32 0-20Z"/></g>
+    <g transform="rotate(180)"><path fill="#f3c6b8" d="M0-20C13-32 13-46 0-56C-13-46-13-32 0-20Z"/></g>
+    <g transform="rotate(225)"><path fill="#f3c6b8" d="M0-20C13-32 13-46 0-56C-13-46-13-32 0-20Z"/></g>
+    <g transform="rotate(270)"><path fill="#f3c6b8" d="M0-20C13-32 13-46 0-56C-13-46-13-32 0-20Z"/></g>
+    <g transform="rotate(315)"><path fill="#f3c6b8" d="M0-20C13-32 13-46 0-56C-13-46-13-32 0-20Z"/></g>
+    <circle fill="#d9566c" r="16"/>
+  </g>
+</svg>
