@@ -5,11 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Invitatory</title>
 <meta name="description" content="Rosaries and prayer beads from the Anglican, Catholic and Eastern Orthodox traditions, with the words for each bead, and the Anglican Daily Office.">
-<meta name="theme-color" content="#8d1226" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#4d0b17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#8d1226">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<script>
+// Light unless the reader chooses otherwise: a browser set to light can still report the phone's dark mode. Here in the head, so the page never flashes the other colours.
+const deviceIsDark = matchMedia('(prefers-color-scheme: dark)');
+let appearance = 'light';
+function setAppearance(chosen) {
+  appearance = ['light', 'dark', 'device'].includes(chosen) ? chosen : 'light';
+  document.documentElement.style.colorScheme = appearance === 'device' ? 'light dark' : appearance;
+  const dark = appearance === 'dark' || (appearance === 'device' && deviceIsDark.matches);
+  document.querySelector('meta[name="theme-color"]').content = dark ? '#4d0b17' : '#8d1226';
+}
+try { setAppearance(localStorage.getItem('appearance')); } catch { setAppearance('light'); }
+deviceIsDark.addEventListener('change', () => setAppearance(appearance));
+</script>
 </head>
 <body class="main-page">
 <a id="home" href="#" aria-label="Main page" title="Main page">
@@ -23,13 +35,19 @@
     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
   </button>
   <div class="menu">
-    <a href="https://github.com/Invitatory/Invitatory">GitHub</a>
+    <a href="https://github.com/Invitatory/invitatory.github.io">GitHub</a>
     <a href="#resources">Our other resources</a>
     <a href="#contact">Contact</a>
     <a href="#license">License</a>
   </div>
   <h2 id="language-label">Language</h2>
   <div class="menu" id="languages" role="group" aria-labelledby="language-label"></div>
+  <h2 id="appearance-label">Appearance</h2>
+  <div class="menu" id="appearance" role="group" aria-labelledby="appearance-label">
+    <button type="button" value="light">Light</button>
+    <button type="button" value="dark">Dark</button>
+    <button type="button" value="device">Same as the device</button>
+  </div>
 </div>
 <div id="rosary" aria-hidden="true" hidden></div>
 <main>
@@ -67,7 +85,7 @@
         <a href="#license">License</a>
         <a href="#contact">Contact</a>
         <a href="#resources">Our other resources</a>
-        <a href="https://github.com/Invitatory/Invitatory">GitHub</a>
+        <a href="https://github.com/Invitatory/invitatory.github.io">GitHub</a>
       </div>
       <p>Copyright © 2026 Neomediavalist</p>
       <p>Free to use, share and change under the GNU General Public License, version 3.</p>

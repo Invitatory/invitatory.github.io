@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light dark;
+  color-scheme: light; /* index.html changes it when the reader chooses */
   --field: light-dark(#8d1226, #4d0b17);
   --rosary-height: 0px;
 }
@@ -129,9 +129,9 @@ body.office-page { display: block; --rosary-height: 52px; }
 body:has(#site-menu:popover-open) > :not(#site-menu) { pointer-events: none; } /* a tap outside only closes the menu */
 #site-menu .menu { padding: 12px 16px; }
 #site-menu h2 { margin: 16px 16px 0; font-size: 22px; }
-#languages > * { background: none; color: var(--rubric); }
-#languages > [aria-current="true"] { background: var(--rubric); color: var(--page); }
-#languages > [aria-current="true"]::after { content: "✓" / ""; }
+:is(#languages, #appearance) > * { background: none; color: var(--rubric); }
+:is(#languages, #appearance) > [aria-current="true"] { background: var(--rubric); color: var(--page); }
+:is(#languages, #appearance) > [aria-current="true"]::after { content: "✓" / ""; }
 #menu-close { width: 48px; min-height: 48px; margin-left: auto; padding: 0; display: grid; place-items: center; border: 0; background: none; color: inherit; }
 #main > footer { padding: 28px 24px calc(28px + env(safe-area-inset-bottom)); background: var(--field); color: #fff; text-align: center; font-size: 15px; }
 #main > footer p { margin: 8px 0 0; }

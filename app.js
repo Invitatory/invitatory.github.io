@@ -240,6 +240,18 @@ $('languages').addEventListener('click', async e => {
   route();
 });
 
+function markAppearance() {
+  for (const button of $('appearance').children) button.setAttribute('aria-current', button.value === appearance);
+}
+markAppearance();
+$('appearance').addEventListener('click', e => {
+  const chosen = e.target.closest('button')?.value;
+  if (!chosen) return;
+  setAppearance(chosen);
+  markAppearance();
+  try { localStorage.setItem('appearance', chosen); } catch {} // as for the language
+});
+
 async function start() {
   drawWindow();
   try {
